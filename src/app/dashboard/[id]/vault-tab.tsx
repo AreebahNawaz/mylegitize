@@ -125,7 +125,7 @@ export default function VaultTab({
       {/* ── Upload form ── */}
       <div
         style={{
-          background: "var(--surface)",
+          background: "var(--bg)",
           border: "1px solid var(--border)",
           borderRadius: "var(--r-lg)",
           padding: "1.75rem",
@@ -396,7 +396,7 @@ export default function VaultTab({
         {/* Stored documents */}
         <div
           style={{
-            background: "var(--surface)",
+            background: "var(--bg)",
             border: "1px solid var(--border)",
             borderRadius: "var(--r)",
             padding: "1.25rem",
@@ -421,7 +421,7 @@ export default function VaultTab({
                     alignItems: "center",
                     gap: "0.75rem",
                     padding: "0.75rem",
-                    background: "var(--bg-3)",
+                    background: "var(--bg)",
                     border: "1px solid var(--border)",
                     borderRadius: "var(--r-sm)",
                   }}
