@@ -1,0 +1,13 @@
+prisma.config.ts(2,35): error TS2307: Cannot find module 'prisma' or its corresponding type declarations.
+prisma/seed.ts(277,7): error TS2322: Type '{ name: string; shortName: string; description: string; whyNeeded: string; penalty: string; penaltyAmount: number; estimatedCost: string; officialPortal: string; applicableTo: BusinessType[]; ... 5 more ...; verifiedBy: string; } | { ...; }' is not assignable to type '((Without<ComplianceRuleUpdateInput, ComplianceRuleUncheckedUpdateInput> & ComplianceRuleUncheckedUpdateInput) | (Without<...> & ComplianceRuleUpdateInput)) & object'.
+  Type '{ name: string; shortName: string; description: string; whyNeeded: string; penalty: string; penaltyAmount: number; estimatedCost: string; officialPortal: string; applicableTo: string[]; applicableCities: never[]; ... 4 more ...; verifiedBy: string; }' is not assignable to type '((Without<ComplianceRuleUpdateInput, ComplianceRuleUncheckedUpdateInput> & ComplianceRuleUncheckedUpdateInput) | (Without<...> & ComplianceRuleUpdateInput)) & object'.
+    Type '{ name: string; shortName: string; description: string; whyNeeded: string; penalty: string; penaltyAmount: number; estimatedCost: string; officialPortal: string; applicableTo: string[]; applicableCities: never[]; ... 4 more ...; verifiedBy: string; }' is not assignable to type 'Without<ComplianceRuleUncheckedUpdateInput, ComplianceRuleUpdateInput> & ComplianceRuleUpdateInput & object'.
+      Type '{ name: string; shortName: string; description: string; whyNeeded: string; penalty: string; penaltyAmount: number; estimatedCost: string; officialPortal: string; applicableTo: string[]; applicableCities: never[]; ... 4 more ...; verifiedBy: string; }' is not assignable to type 'ComplianceRuleUpdateInput'.
+        Types of property 'applicableTo' are incompatible.
+          Type 'string[]' is not assignable to type 'BusinessType[] | ComplianceRuleUpdateapplicableToInput | undefined'.
+            Type 'string[]' is not assignable to type 'BusinessType[]'.
+              Type 'string' is not assignable to type 'BusinessType'.
+src/app/api/auth/register/route.ts(31,45): error TS2339: Property 'errors' does not exist on type 'ZodError<unknown>'.
+src/app/api/business-profiles/route.ts(31,74): error TS2339: Property 'errors' does not exist on type 'ZodError<unknown>'.
+src/app/dashboard/[id]/page.tsx(427,61): error TS2322: Type '{ size: number; color: string; title: string; }' is not assignable to type 'IntrinsicAttributes & Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>'.
+  Property 'title' does not exist on type 'IntrinsicAttributes & Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>'.
